@@ -37,7 +37,7 @@ class OmkarGutal:
     mlops_stack = ["Azure DevOps", "GitHub Actions", "Docker"]
     genai_stack = ["Azure AI Foundry", "Hugging Face", "Claude", "OpenAI Codex", "Microsoft Copilot"]
     currently   = "Building production-grade ML pipelines"
-    open_to     = ["Data Science roles", "ML internships", "Open-source collaboration"]
+    open_to     = ["Data Science roles", "Open-source collaboration"]
 
     def philosophy(self):
         return "A model is only as good as the decision it improves."
@@ -136,9 +136,6 @@ flowchart LR
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkargutal&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=omkargutal&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omkargutal&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
 </div>
 
 ---
